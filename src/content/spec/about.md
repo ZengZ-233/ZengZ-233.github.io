@@ -227,6 +227,29 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 
 ## Research Projects
 
+### Graduate
+
+<div class="publication-list">
+<details class="publication-card">
+<summary class="publication-summary project-summary">
+<span class="publication-title">POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation</span>
+<span class="publication-cue" aria-hidden="true">+</span>
+<span class="project-meta">
+<span class="publication-venue">Video world models · Sep 2026 – Present</span>
+<a class="project-home no-styling" href="https://pot-rag.github.io/POT-RAG/" target="_blank" rel="noopener noreferrer">Project page <span aria-hidden="true">↗</span></a>
+</span>
+</summary>
+<div class="publication-body"><ul>
+<li><strong>Problem.</strong> Retrieving past frames using global embeddings can lose local detail and changes across frames. Over long sequences, subjects can drift, scenes can distort, and exposure can become unstable.</li>
+<li><strong>Method.</strong> POT-RAG uses the first frame in a recent window as a spatial anchor and aligns patches sequentially with time-modulated Sinkhorn optimal transport. Match confidence determines which patches contribute to a virtual frame and which preserve new details as residual tokens. A frozen autoencoder projects both into a retrieval query without additional training.</li>
+<li><strong>Results.</strong> POT-RAG achieved the best average rank on VBench-Long across multiple autoregressive video models. Each retrieval took about 9 ms.</li>
+</ul>
+</div>
+</details>
+</div>
+
+### Undergraduate
+
 <div class="publication-list">
 <details class="publication-card">
 <summary class="publication-summary"><span><h3 class="publication-title">Real-time Road Safety Detection with Lightweight Neural Networks</h3><p class="publication-venue">Provincial undergraduate research project · Project Lead · May 2024 - May 2025</p></span><span class="publication-cue">+</span></summary>
@@ -250,7 +273,7 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 <summary class="publication-summary"><span><h3 class="publication-title">Guijie Yimeng: A Digital-IP-driven Immersive Heritage Metaverse</h3><p class="publication-venue">Provincial undergraduate research project · Second Lead · May 2025 - May 2026</p></span><span class="publication-cue">+</span></summary>
 <div class="publication-body"><ul>
 <li><strong>AIGC:</strong> Led character generation using LoRA fine-tuning for controllable heritage-themed IP characters, and integrated an LLM for multilingual dialogue.</li>
-<li><strong>Integration:</strong> Connected AIGC content to XR environments and blockchain digital collectibles for a no-code creation space. Filed an invention patent application for AR smart glasses for cultural heritage guidance.</li>
+<li><strong>Integration.</strong> Connected AIGC content to XR environments and blockchain digital collectibles for a no-code creation space. Filed a utility model patent application for AR smart glasses for cultural heritage guidance.</li>
 </ul></div>
 </details>
 
@@ -293,9 +316,9 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 ## Patents & Software Copyrights
 
 <div class="news-list">
-<article class="news-card"><h3 class="news-title">AR Smart Glasses for Cultural Heritage Guidance</h3><p class="news-meta">Invention patent application · Jul 2025</p><div class="news-description"></div></article>
+<article class="news-card has-cert" data-cert="/awards/heritage-ar-patent-notice.webp" data-cert-title="AR Smart Glasses for Cultural Heritage Guidance · Notice of Acceptance of Patent Application"><h3 class="news-title">AR Smart Glasses for Cultural Heritage Guidance</h3><p class="news-meta">Utility model patent application accepted for processing · Jul 2025 <span class="cert-action">View notice</span></p></article>
 <article class="news-card"><h3 class="news-title">Campus Q&amp;A App</h3><p class="news-meta">Software copyright · 2026</p><div class="news-description"></div></article>
-<article class="news-card"><h3 class="news-title">Road Safety Detection System</h3><p class="news-meta">Software copyright · Oct 2024</p><div class="news-description"></div></article>
+<article class="news-card has-cert" data-cert="/awards/road-safety-copyright.webp" data-cert-title="Road Safety Detection System V1.0 · Software Copyright Registration Certificate"><h3 class="news-title">Road Safety Detection System</h3><p class="news-meta">Software copyright · Oct 2024 <span class="cert-action">View registration certificate</span></p></article>
 </div>
 
 ## Skills

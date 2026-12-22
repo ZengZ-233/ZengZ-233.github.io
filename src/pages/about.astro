@@ -68,10 +68,10 @@ for (const [path, url] of Object.entries(certImageRecords)) {
                     <path d="M6 6 L18 18 M18 6 L6 18"></path>
                 </svg>
             </button>
-            <div class="cert-modal-image-wrap" data-cert-modal-image-wrap>
+            <a class="cert-modal-image-wrap" data-cert-modal-image-wrap target="_blank" rel="noopener noreferrer" data-no-swup>
                 <div class="cert-modal-spinner" data-cert-modal-spinner aria-hidden="true"></div>
-                <img class="cert-modal-image" data-cert-modal-img src="" alt="" />
-            </div>
+                <img class="cert-modal-image" data-cert-modal-img alt="" />
+            </a>
             <div class="cert-modal-gallery" data-cert-modal-gallery role="region" aria-labelledby="cert-modal-caption" tabindex="0" hidden></div>
             <p class="cert-modal-caption" id="cert-modal-caption" data-cert-modal-title></p>
         </div>
@@ -112,6 +112,16 @@ for (const [path, url] of Object.entries(certImageRecords)) {
     :global(.about-content .news-meta) {
         line-height: 1.7;
         overflow-wrap: anywhere;
+    }
+    :global(.news-card.has-cert .news-meta) {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 0.85rem;
+    }
+    :global(.cert-action) {
+        color: var(--btn-content);
+        text-decoration: underline;
+        text-underline-offset: 0.2em;
     }
     :global(.about-content .news-description ul),
     :global(.about-content .publication-body ul) {
@@ -474,6 +484,35 @@ for (const [path, url] of Object.entries(certImageRecords)) {
         font-style: italic;
         font-size: 0.85rem;
     }
+    :global(.publication-summary.project-summary) {
+        grid-template-columns: minmax(0, 1fr) auto;
+        row-gap: 0.55rem;
+    }
+    :global(.project-meta) {
+        grid-column: 1 / -1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem;
+    }
+    :global(.project-meta .publication-venue) { margin: 0; }
+    :global(.about-content .project-meta .project-home) {
+        display: inline-flex;
+        gap: 0.2rem;
+        align-items: center;
+        padding: 0.3rem 0.5rem;
+        border-radius: 999px;
+        background: var(--btn-regular-bg);
+        color: var(--btn-content);
+        font-size: 0.82rem;
+        font-weight: 600;
+        line-height: 1.5;
+        white-space: nowrap;
+        text-decoration: none;
+    }
+    :global(.about-content .project-meta .project-home:hover) {
+        background: var(--btn-regular-bg-hover);
+    }
     :global(.publication-body) {
         border-top: 1px solid var(--line-divider);
         padding: 0.9rem 1.1rem 1.05rem;
@@ -798,12 +837,12 @@ for (const [path, url] of Object.entries(certImageRecords)) {
     }
 
     /* 可点击查看证书 */
-    :global(.award-item.has-cert) {
+    :global(.about-content .has-cert) {
         position: relative;
         padding-right: 2.5rem;
         cursor: pointer;
     }
-    :global(.award-item.has-cert::after) {
+    :global(.about-content .has-cert::after) {
         content: "";
         position: absolute;
         top: 50%;
@@ -811,7 +850,7 @@ for (const [path, url] of Object.entries(certImageRecords)) {
         width: 1.05rem;
         height: 1.05rem;
         transform: translateY(-50%);
-        background-color: var(--text-50);
+        background-color: var(--text-50, currentColor);
         opacity: 0.45;
         -webkit-mask-position: center;
         mask-position: center;
@@ -823,13 +862,13 @@ for (const [path, url] of Object.entries(certImageRecords)) {
         mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><path d='M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z'/><circle cx='12' cy='12' r='3'/></svg>");
         transition: opacity 0.2s, background-color 0.2s, right 0.2s;
     }
-    :global(.award-item.has-cert:hover::after),
-    :global(.award-item.has-cert:focus-visible::after) {
+    :global(.about-content .has-cert:hover::after),
+    :global(.about-content .has-cert:focus-visible::after) {
         opacity: 0.95;
         background-color: var(--primary);
         right: 0.75rem;
     }
-    :global(.award-item.has-cert:focus-visible) {
+    :global(.about-content .has-cert:focus-visible) {
         outline: 2px solid var(--primary);
         outline-offset: 2px;
     }
@@ -918,9 +957,10 @@ for (const [path, url] of Object.entries(certImageRecords)) {
         flex: 1 1 auto;
         min-height: 0;
         min-width: 0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        display: grid;
+        grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+        place-items: center;
+        cursor: zoom-in;
         border-radius: var(--radius-large);
         overflow: hidden;
         background: rgb(255 255 255 / 5%);
@@ -1138,7 +1178,12 @@ for (const [path, url] of Object.entries(certImageRecords)) {
             } else {
                 img.classList.remove("is-loaded");
                 spinner.classList.remove("is-hidden");
-                img.src = resolveCertUrl(key);
+                const url = resolveCertUrl(key);
+                imageWrap.href = url;
+                imageWrap.title = source.closest('[data-about-lang-panel="zh"]')
+                    ? "在新标签页查看原图"
+                    : "Open full-size image in a new tab";
+                img.src = url;
                 img.alt = title;
             }
             if (!modal.open) modal.showModal();
@@ -1155,6 +1200,7 @@ for (const [path, url] of Object.entries(certImageRecords)) {
             document.body.style.overflow = "";
             closeTimer = setTimeout(() => {
                 modal.close();
+                imageWrap.removeAttribute("href");
                 img.removeAttribute("src");
                 gallery.replaceChildren();
                 if (lastFocus) {
@@ -1188,7 +1234,7 @@ for (const [path, url] of Object.entries(certImageRecords)) {
         document.addEventListener("click", (event) => {
             const t = event.target;
             if (!t) return;
-            const item = t.closest && t.closest(".award-item.has-cert");
+            const item = t.closest && t.closest(".about-content .has-cert");
             if (item && !(t.closest && t.closest("[data-cert-modal]"))) {
                 event.preventDefault();
                 open(item);
@@ -1213,10 +1259,11 @@ for (const [path, url] of Object.entries(certImageRecords)) {
         }, { signal });
     }
 
-    function makeAwardsFocusable() {
-        document.querySelectorAll(".award-item.has-cert").forEach((el) => {
+    function initCertificateTriggers() {
+        document.querySelectorAll(".about-content .has-cert").forEach((el) => {
             if (!el.hasAttribute("tabindex")) el.setAttribute("tabindex", "0");
             if (!el.hasAttribute("role")) el.setAttribute("role", "button");
+            el.setAttribute("aria-haspopup", "dialog");
         });
     }
 
@@ -1352,7 +1399,7 @@ for (const [path, url] of Object.entries(certImageRecords)) {
         initLangSwitch();
         enhanceBibtex();
         initCertModal();
-        makeAwardsFocusable();
+        initCertificateTriggers();
         rebuildToc();
     }
 

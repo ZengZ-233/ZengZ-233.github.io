@@ -78,7 +78,7 @@ export const timelineEvents: TimelineEvent[] = [
 		date: "2025年5月 - 2026年5月",
 		title:
 			"省级大创-第二负责人-“桂界遗梦”——数字IP驱动的桂林非遗沉浸式文化体验传承元宇宙",
-		description: "主导基于 LoRA 的非遗主题角色生成，接入多语言大模型对话，整合 XR 场景与数字藏品模块；申请非遗 AR 智能导览眼镜发明专利。",
+		description: "主导基于 LoRA 的非遗主题角色生成，接入多语言大模型对话，整合 XR 场景与数字藏品模块。非遗 AR 智能导览眼镜实用新型专利申请已受理。",
 		icon: "material-symbols:code-rounded",
 		category: "项目",
 		type: "project",

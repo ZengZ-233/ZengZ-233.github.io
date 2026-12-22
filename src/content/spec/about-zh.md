@@ -227,6 +227,29 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 
 ## 项目经历
 
+### 研究生阶段
+
+<div class="publication-list">
+<details class="publication-card">
+<summary class="publication-summary project-summary">
+<span class="publication-title">POT-RAG：基于 Patch 级最优传输的检索增强长视频生成</span>
+<span class="publication-cue" aria-hidden="true">+</span>
+<span class="project-meta">
+<span class="publication-venue">视频世界模型 · 2026.09 – 至今</span>
+<a class="project-home no-styling" href="https://pot-rag.github.io/POT-RAG/" target="_blank" rel="noopener noreferrer">项目主页 <span aria-hidden="true">↗</span></a>
+</span>
+</summary>
+<div class="publication-body"><ul>
+<li><strong>研究问题</strong>　用整帧特征检索历史画面时，局部细节和跨帧变化容易丢失。随着视频变长，主体外观、场景结构和曝光可能逐渐偏离原始画面。</li>
+<li><strong>方法</strong>　以近期窗口的首帧为空间锚点，通过带时间调制的 Sinkhorn 最优传输逐帧对齐图像块。根据匹配置信度将稳定信息合成虚拟帧，将新增细节保留为残差 token，再用冻结的自编码器生成检索向量。整个过程无需额外训练。</li>
+<li><strong>结果</strong>　在多个自回归视频生成模型上，POT-RAG 的 VBench-Long 平均排名第一，单次检索耗时约 9 毫秒。</li>
+</ul>
+</div>
+</details>
+</div>
+
+### 本科阶段
+
 <div class="publication-list">
 <details class="publication-card">
 <summary class="publication-summary"><span><h3 class="publication-title">基于轻量化神经网络的实时道路安全检测系统</h3><p class="publication-venue">省级大创 · 项目负责人 · 2024.05 - 2025.05</p></span><span class="publication-cue">+</span></summary>
@@ -250,7 +273,7 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 <summary class="publication-summary"><span><h3 class="publication-title">“桂界遗梦”：数字 IP 驱动的非遗沉浸式传承元宇宙</h3><p class="publication-venue">省级大创 · 第二负责人 · 2025.05 - 2026.05</p></span><span class="publication-cue">+</span></summary>
 <div class="publication-body"><ul>
 <li><strong>AIGC：</strong>主导 IP 角色生成模块，基于 LoRA 微调实现非遗主题角色形象的可控生成，接入大语言模型构建多语言智能对话交互。</li>
-<li><strong>集成：</strong>对接 XR 沉浸式场景与区块链数字藏品模块，支撑零代码创作空间落地；申请发明专利《一种非遗 AR 智能导览眼镜》。</li>
+<li><strong>集成</strong>　对接 XR 沉浸式场景与区块链数字藏品模块，支撑零代码创作空间落地。《一种非遗 AR 智能导览眼镜》实用新型专利申请已受理。</li>
 </ul></div>
 </details>
 
@@ -293,9 +316,9 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 ## 知识产权
 
 <div class="news-list">
-<article class="news-card"><h3 class="news-title">一种非遗 AR 智能导览眼镜</h3><p class="news-meta">发明专利申请 · 2025.07</p><div class="news-description"></div></article>
+<article class="news-card has-cert" data-cert="/awards/heritage-ar-patent-notice.webp" data-cert-title="一种非遗 AR 智能导览眼镜 · 专利申请受理通知书"><h3 class="news-title">一种非遗 AR 智能导览眼镜</h3><p class="news-meta">实用新型专利申请已受理 · 2025.07 <span class="cert-action">查看受理通知书</span></p></article>
 <article class="news-card"><h3 class="news-title">校园智能问答 App</h3><p class="news-meta">软件著作权 · 2026</p><div class="news-description"></div></article>
-<article class="news-card"><h3 class="news-title">道路安全检测系统</h3><p class="news-meta">软件著作权 · 2024.10</p><div class="news-description"></div></article>
+<article class="news-card has-cert" data-cert="/awards/road-safety-copyright.webp" data-cert-title="道路安全检测系统 V1.0 · 计算机软件著作权登记证书"><h3 class="news-title">道路安全检测系统</h3><p class="news-meta">软件著作权 · 2024.10 <span class="cert-action">查看登记证书</span></p></article>
 </div>
 
 ## 专业技能
