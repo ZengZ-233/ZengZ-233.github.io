@@ -18,9 +18,8 @@ const config = profileConfig;
         <ImageWrapper src={config.avatar || ""} alt="Profile Image of the Author" class="w-full h-full"></ImageWrapper>
     </a>
     <div class="px-1">
-        <div class="font-bold text-xl text-center mb-1.5 dark:text-neutral-50 transition">{config.name}</div>
-        <div class="h-1 w-5 bg-[var(--primary)] mx-auto rounded-full mb-3 transition"></div>
-        <div class="text-center text-sm leading-relaxed text-50 mb-4 transition">{config.bio}</div>
+        <div class="font-bold text-xl text-center mb-4 dark:text-neutral-50 transition">{config.name}</div>
+        {config.bio && <div class="text-center text-sm leading-relaxed text-50 mb-4 transition">{config.bio}</div>}
         <div class="flex flex-wrap gap-2.5 justify-center">
             {config.links.length > 1 && config.links.map(item =>
                     <a rel="me" aria-label={item.name} href={item.url} target="_blank" class="btn-regular rounded-lg h-10 w-10 active:scale-90">

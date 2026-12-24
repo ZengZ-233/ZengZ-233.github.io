@@ -1,8 +1,24 @@
 @tailwind components;
 
+html {
+    background-color: var(--page-bg);
+    background-image:
+        radial-gradient(ellipse 85% 45% at 50% -10%, oklch(0.91 0.045 var(--hue) / 0.55), transparent),
+        linear-gradient(180deg, oklch(0.962 0.016 var(--hue)) 0%, oklch(0.98 0.005 var(--hue)) 100%);
+    background-attachment: fixed;
+}
+
+html.dark {
+    background-color: var(--page-bg);
+    background-image:
+        radial-gradient(ellipse 85% 45% at 50% -10%, oklch(0.32 0.06 var(--hue) / 0.45), transparent),
+        linear-gradient(180deg, oklch(0.225 0.026 var(--hue)) 0%, oklch(0.195 0.022 var(--hue)) 100%);
+    background-attachment: fixed;
+}
+
 @layer components {
     .card-base {
-        @apply rounded-[var(--radius-large)] overflow-hidden bg-[var(--card-bg)] border border-[var(--line-divider)] transition;
+        @apply rounded-[var(--radius-large)] overflow-hidden bg-[var(--card-bg)] border border-[var(--line-divider)] shadow-[0_2px_10px_-4px_rgba(15,23,42,0.06)] dark:shadow-[0_4px_16px_-4px_rgba(0,0,0,0.28)] transition;
     }
     h1, h2, h3, h4, h5, h6, p, a, span, li, ul, ol, blockquote, code, pre, table, th, td, strong {
         @apply transition;
