@@ -20,14 +20,18 @@ const len = page.data.length;
 
 <MainGridLayout>
     {page.currentPage === 1 && (
-        <section class="card-base p-6 md:p-8 mb-4" aria-labelledby="profile-intro-title">
-            <p class="text-[var(--primary)] font-medium mb-2">研究与实践</p>
-            <h1 id="profile-intro-title" class="text-3xl font-bold text-90 mb-3">曾智尊 <span class="text-xl font-medium text-75">Zhizun Zeng</span></h1>
-            <p class="text-75 text-base leading-relaxed">欢迎查阅我的个人博客</p>
+        <section class="card-base px-7 py-7 md:px-10 md:py-8 mb-6" aria-labelledby="profile-intro-title">
+            <p class="text-xs tracking-[0.14em] uppercase text-[var(--primary)] font-semibold mb-2">Research &amp; Notes</p>
+            <h1 id="profile-intro-title" class="text-2xl md:text-3xl font-bold text-90 mb-3">
+                曾智尊 <span class="text-lg md:text-xl font-medium text-50 ml-1">Zhizun Zeng</span>
+            </h1>
+            <p class="text-75 text-[0.95rem] leading-7 max-w-2xl">
+                深圳大学计算机科学与技术硕士生，研究方向聚焦视频世界模型、生成式模型与多模态学习。这里记录研究笔记、论文解读与工程实践。
+            </p>
             <div class="flex flex-wrap gap-3 mt-5">
-                <a class="btn-regular rounded-lg px-4 py-2 font-medium" href={url('/about/')}>个人简历</a>
-                <a class="btn-regular rounded-lg px-4 py-2 font-medium" href={url('/timeline/')}>经历时间线</a>
-
+                <a class="btn-regular rounded-lg px-4 py-2 text-sm font-medium" href={url('/about/')}>个人简历</a>
+                <a class="btn-regular rounded-lg px-4 py-2 text-sm font-medium" href={url('/timeline/')}>经历时间线</a>
+                <a class="btn-regular rounded-lg px-4 py-2 text-sm font-medium" href="https://github.com/ZengZ-233" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
         </section>
     )}

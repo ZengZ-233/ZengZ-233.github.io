@@ -37,6 +37,7 @@ M.S. student in Computer Science and Technology at Shenzhen University, with a B
 
 <div class="interest-tags">
 <span class="interest-tag">Video World Models</span>
+<span class="interest-tag">Video Generation</span>
 <span class="interest-tag">Reward Model</span>
 <span class="interest-tag">Reinforcement Learning</span>
 <span class="interest-tag">VLM</span>
@@ -50,12 +51,12 @@ M.S. student in Computer Science and Technology at Shenzhen University, with a B
 ## Internship Experience
 
 <div class="news-list">
-<article class="news-card"><h3 class="news-title">Nanjing Kaiwei Network Technology Co., Ltd.</h3><p class="news-meta">Jul - Sep 2026 · Nanjing · Research Intern · Image Generation / Model Evaluation</p></article>
+<article class="news-card"><h3 class="news-title">Nanjing Kaiwei Network Technology Co., Ltd.</h3><p class="news-meta">Jul - Aug 2026 · Nanjing · Research Intern · Image Generation Group</p></article>
 </div>
 
 ## Publications & Submissions
 
-### First & Student First Author
+### First Author
 
 <div class="publication-list">
 <details class="publication-card">
@@ -225,6 +226,19 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 </details>
 </div>
 
+### Open-Source & Technical Reports
+
+<div class="publication-list">
+<article class="news-card">
+<h3 class="news-title">Hierarchical Progressive Cross-modal Information Interaction for Incomplete Multimodal Brain Tumor Segmentation</h3>
+<p class="news-meta">Open-source code &amp; manuscript · <a href="https://github.com/ZengZ-233/Missing-Modality-BraTS/tree/master/HPCMII" target="_blank" rel="noopener noreferrer">GitHub [Code] ↗</a></p>
+</article>
+<article class="news-card">
+<h3 class="news-title">More Should Be Better: Incremental Self-Distillation for Multimodal Brain Tumor Segmentation with Missing Modalities</h3>
+<p class="news-meta">Technical report · <a href="https://github.com/ZengZ-233/Missing-Modality-BraTS/tree/master/CISD" target="_blank" rel="noopener noreferrer">GitHub [Report] ↗</a></p>
+</article>
+</div>
+
 ## Research Projects
 
 ### Graduate
@@ -327,5 +341,4 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 <li><strong>Languages:</strong> Python, C++, LaTeX.</li>
 <li><strong>Frameworks:</strong> PyTorch, Lightning, Ultralytics, diffusers, transformers, OpenCV, LangChain.</li>
 <li><strong>Engineering:</strong> Multi-GPU parallel inference, ONNX / NCNN deployment, LoRA fine-tuning, Flask services, Linux / Git.</li>
-<li><strong>English:</strong> CET-4.</li>
 </ul>

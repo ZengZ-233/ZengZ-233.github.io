@@ -13,7 +13,6 @@ import ImageWrapper from "../../components/misc/ImageWrapper.astro";
 import PostMetadata from "../../components/PostMeta.astro";
 import { profileConfig, siteConfig } from "../../config";
 import { formatDateToYYYYMMDD } from "../../utils/date-utils";
-import demoAvatar from "../../assets/images/demo-avatar.jpg";
 
 export async function getStaticPaths() {
 	const blogEntries = await getSortedPosts();
@@ -28,10 +27,7 @@ const { Content, headings } = await entry.render();
 
 const { remarkPluginFrontmatter } = await entry.render();
 
-const resolvedPostBanner =
-	entry.data.image === "assets/images/demo-avatar.jpg"
-		? demoAvatar.src
-		: entry.data.image;
+const resolvedPostBanner = entry.data.image;
 
 const jsonLd = {
 	"@context": "https://schema.org",

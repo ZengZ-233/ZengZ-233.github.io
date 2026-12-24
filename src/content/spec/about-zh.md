@@ -37,6 +37,7 @@
 
 <div class="interest-tags">
 <span class="interest-tag">视频世界模型</span>
+<span class="interest-tag">视频生成</span>
 <span class="interest-tag">Reward Model</span>
 <span class="interest-tag">强化学习</span>
 <span class="interest-tag">VLM</span>
@@ -50,12 +51,12 @@
 ## 实习经历
 
 <div class="news-list">
-<article class="news-card"><h3 class="news-title">南京开为网络科技有限公司</h3><p class="news-meta">2026.07 - 2026.09 · 南京 · 科研实习生 · 图像生成组（大模型评测）</p></article>
+<article class="news-card"><h3 class="news-title">南京开为网络科技有限公司</h3><p class="news-meta">2026.07 - 2026.08 · 南京 · 科研实习生 · 图像生成组</p></article>
 </div>
 
 ## 论文与投稿
 
-### 第一作者 / 学生一作
+### 第一作者
 
 <div class="publication-list">
 <details class="publication-card">
@@ -225,6 +226,19 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 </details>
 </div>
 
+### 开源与技术报告
+
+<div class="publication-list">
+<article class="news-card">
+<h3 class="news-title">Hierarchical Progressive Cross-modal Information Interaction for Incomplete Multimodal Brain Tumor Segmentation</h3>
+<p class="news-meta">开源代码与文稿 · <a href="https://github.com/ZengZ-233/Missing-Modality-BraTS/tree/master/HPCMII" target="_blank" rel="noopener noreferrer">GitHub [Code] ↗</a></p>
+</article>
+<article class="news-card">
+<h3 class="news-title">More Should Be Better: Incremental Self-Distillation for Multimodal Brain Tumor Segmentation with Missing Modalities</h3>
+<p class="news-meta">技术报告 · <a href="https://github.com/ZengZ-233/Missing-Modality-BraTS/tree/master/CISD" target="_blank" rel="noopener noreferrer">GitHub [Report] ↗</a></p>
+</article>
+</div>
+
 ## 项目经历
 
 ### 研究生阶段
@@ -327,5 +341,4 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 <li><strong>语言：</strong>Python、C++、LaTeX。</li>
 <li><strong>框架：</strong>PyTorch、Lightning、Ultralytics、diffusers、transformers、OpenCV、LangChain。</li>
 <li><strong>工程：</strong>多卡并行推理、ONNX / NCNN 端侧部署、LoRA 高效微调、Flask 服务化、Linux / Git。</li>
-<li><strong>英语：</strong>CET-4。</li>
 </ul>
