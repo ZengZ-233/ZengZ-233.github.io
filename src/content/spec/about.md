@@ -322,7 +322,7 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 ## Honors & Scholarships
 
 <ul class="award-list">
-<li class="award-item"><span class="award-medal" aria-hidden="true">★</span><div class="award-text"><p class="award-name">Graduate Entrance Scholarship</p><p class="award-detail">2026 - 2027 · CNY 15,000</p></div></li>
+<li class="award-item has-cert" data-cert="/awards/szu-graduate-scholarship-2026.webp" data-cert-title="Shenzhen University Graduate Academic Scholarship Certificate · 2026 - 2027 · Special Prize"><span class="award-medal" aria-hidden="true">★</span><div class="award-text"><p class="award-name">Graduate Entrance Scholarship</p><p class="award-detail">2026 - 2027 · CNY 15,000</p></div></li>
 <li class="award-item"><span class="award-medal" aria-hidden="true">★</span><div class="award-text"><p class="award-name">Second-Class University Scholarship</p><p class="award-detail">2023 - 2024 · CNY 800</p></div></li>
 <li class="award-item"><span class="award-medal" aria-hidden="true">★</span><div class="award-text"><p class="award-name">First-Class University Scholarship</p><p class="award-detail">2022 - 2023 · CNY 1,600</p></div></li>
 </ul>

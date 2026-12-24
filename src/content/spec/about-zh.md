@@ -322,7 +322,7 @@ keywords = {Gaze Estimation, State Space Model, VMamba, Hybrid Model}
 ## 荣誉与奖学金
 
 <ul class="award-list">
-<li class="award-item"><span class="award-medal" aria-hidden="true">★</span><div class="award-text"><p class="award-name">研究生入学奖学金</p><p class="award-detail">2026 - 2027 学年 · CNY 15,000</p></div></li>
+<li class="award-item has-cert" data-cert="/awards/szu-graduate-scholarship-2026.webp" data-cert-title="深圳大学研究生学业奖学金证明 · 2026 - 2027 学年 · 硕士特等奖"><span class="award-medal" aria-hidden="true">★</span><div class="award-text"><p class="award-name">研究生入学奖学金</p><p class="award-detail">2026 - 2027 学年 · CNY 15,000</p></div></li>
 <li class="award-item"><span class="award-medal" aria-hidden="true">★</span><div class="award-text"><p class="award-name">校级二等奖学金</p><p class="award-detail">2023 - 2024 学年 · CNY 800</p></div></li>
 <li class="award-item"><span class="award-medal" aria-hidden="true">★</span><div class="award-text"><p class="award-name">校级一等奖学金</p><p class="award-detail">2022 - 2023 学年 · CNY 1,600</p></div></li>
 </ul>
