@@ -13,7 +13,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "视频世界模型 · 生成式模型 · 多模态学习",
 	lang: "zh_CN", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
 	themeColor: {
-		hue: 225, // Clear winter-sky cobalt blue matching the avatar
+		hue: 255, // Clean sky-cobalt blue (avoids cyan/ink tint)
 		fixed: false, // Hide the theme color picker for visitors
 	},
 	banner: {
